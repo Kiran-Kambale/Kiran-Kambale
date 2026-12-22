@@ -80,5 +80,6 @@ Vector search with **pgvector** and what it takes to run it in production. See m
 <div align="center">
 
 **A backup is only proven when you’ve restored it.**
+© 2026 Kiran Kambale. Please don’t reuse without permission.
 
 </div>
