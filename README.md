@@ -71,7 +71,7 @@ Vector search with **pgvector** and what it takes to run it in production. See m
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kiran-Kambale&show_icons=true&theme=tokyonight&hide_border=true" alt="Kiran’s GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kiran-Kambale&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kiran-Kambale&theme=tokyo-night&hide_border=true" width="100%" alt="Kiran’s contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kiran-Kambale&theme=tokyo-night&hide_border=true" width="100%" alt="Kiran’s contribution activity graph"/>
 
 </div>
 
@@ -80,6 +80,7 @@ Vector search with **pgvector** and what it takes to run it in production. See m
 <div align="center">
 
 **A backup is only proven when you’ve restored it.**
+
 © 2026 Kiran Kambale. Please don’t reuse without permission.
 
 </div>
